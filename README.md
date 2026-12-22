@@ -6,7 +6,7 @@ A modern and responsive **Random Quote Generator** built using **React.js** and 
 
 ## 📌 Features
 
-- 🎲 Generate a random quote instantly
+- 🎲 Generate a random quote instantl
 - 🔍 Search quotes by text or author
 - 🏷️ Filter quotes by category
 - 🎨 Modern and responsive UI
