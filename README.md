@@ -11,7 +11,7 @@ A modern and responsive **Random Quote Generator** built using **React.js** and 
 - 🏷️ Filter quotes by category 
 - 🎨 Modern and responsive UI
 - ⚡ Fast performance with Vite
-- ✨ Smooth transitions and clean design
+- ✨ Smooth transitions and clean design 
 
 ---
 
