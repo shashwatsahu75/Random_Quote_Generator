@@ -15,7 +15,7 @@ A modern and responsive **Random Quote Generator** built using **React.js** and 
    
 ---
   
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack 
 
 - React.js
 - Vite
