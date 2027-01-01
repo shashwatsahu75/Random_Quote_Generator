@@ -14,7 +14,7 @@ A modern and responsive **Random Quote Generator** built using **React.js** and 
 - ✨ Smooth transitions and clean design 
  
 ---
-
+ 
 ## 🛠️ Tech Stack
 
 - React.js
